@@ -3,9 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-<meta name="theme-color" content="#13284D">
+<meta name="theme-color" content="#0B2066">
 <title>PHAVI Digital</title>
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F8F86'/%3E%3Ctext x='32' y='44' font-family='Georgia,serif' font-size='36' font-weight='700' text-anchor='middle' fill='%23FFFFFF'%3EP%3C/text%3E%3C/svg%3E">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="mark.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -17,11 +18,11 @@
     --line:#E1E6EF;
     --ink:#121A2B;
     --muted:#5B6577;
-    --brand:#13284D;
-    --brand-2:#1C3A6B;
-    --brand-soft:#E7ECF5;
-    --gold:#0F8F86;
-    --gold-soft:#DFF3F1;
+    --brand:#0B2066;
+    --brand-2:#163A9C;
+    --brand-soft:#E6ECFA;
+    --gold:#0A8DE6;
+    --gold-soft:#E1F1FD;
     --good:#1E7A4C;  --good-soft:#E5F3EB;
     --bad:#B42318;   --bad-soft:#FBEAE8;
     --warn:#8A5A00;  --warn-soft:#FFF3D6;
@@ -37,12 +38,17 @@
 
   /* ---------- Shell ---------- */
   .shell{display:grid;grid-template-columns:252px minmax(0,1fr);min-height:100vh;}
-  .side{position:sticky;top:0;height:100vh;background:var(--brand);color:#E6EFEC;display:flex;flex-direction:column;gap:2px;padding:22px 14px 18px;overflow-y:auto;}
+  .side{position:sticky;top:0;height:100vh;background:var(--brand);color:#E8EEFB;display:flex;flex-direction:column;gap:2px;padding:22px 14px 18px;overflow-y:auto;}
   .logo{display:flex;gap:11px;align-items:center;}
-  .side .logo{padding:2px 8px 26px;}
+  .side .logo{padding:2px 4px 22px;}
+  .logo-card{background:#fff;border-radius:12px;padding:8px 12px;display:flex;align-items:center;box-shadow:0 1px 2px rgba(0,0,0,.12);}
+  .logo-card img{display:block;width:100%;height:auto;max-width:200px;}
+  .side .logo-card{width:100%;}
+  .auth-brand .logo-card{padding:12px 18px;max-width:300px;}
+  .auth-brand .logo-card img{max-width:264px;}
   .mark{width:38px;height:38px;border-radius:10px;background:var(--gold);color:var(--brand);display:grid;place-items:center;font-family:'Fraunces',serif;font-weight:700;font-size:20px;flex:none;}
   .wordmark b{display:block;font-family:'Fraunces',serif;font-weight:600;font-size:17px;color:#fff;letter-spacing:-.01em;line-height:1.1;}
-  .wordmark span{display:block;font-size:12px;color:#A7C1BA;margin-top:2px;}
+  .wordmark span{display:block;font-size:12px;color:#A9BCE6;margin-top:2px;}
   .navlink{display:flex;align-items:center;gap:12px;width:100%;padding:10px 12px;border-radius:9px;border:0;background:none;color:#C6D8D3;cursor:pointer;text-align:left;font-weight:600;font-size:14px;}
   .navlink:hover{background:rgba(255,255,255,.07);color:#fff;}
   .navlink.active{background:#fff;color:var(--brand);}
@@ -53,9 +59,9 @@
   .avatar{width:36px;height:36px;border-radius:50%;background:var(--gold-soft);color:var(--brand);display:grid;place-items:center;font-weight:800;font-size:13px;flex:none;border:0;cursor:default;}
   .me .who{min-width:0;flex:1;}
   .me .who b{display:block;color:#fff;font-size:13.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
-  .me .who span{font-size:12px;color:#A7C1BA;}
+  .me .who span{font-size:12px;color:#A9BCE6;}
   .iconbtn{width:36px;height:36px;border-radius:9px;border:1px solid var(--line);background:var(--surface);display:grid;place-items:center;cursor:pointer;color:var(--muted);flex:none;}
-  .side .iconbtn,.topbar .iconbtn{background:transparent;border-color:rgba(255,255,255,.2);color:#D3E2DE;}
+  .side .iconbtn,.topbar .iconbtn{background:transparent;border-color:rgba(255,255,255,.2);color:#D3DEF5;}
   .topbar{display:none;}
   main{padding:30px 36px 56px;max-width:1220px;width:100%;}
 
@@ -146,7 +152,7 @@
 
   /* conversion strip: the signature element */
   .convert{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr) auto minmax(0,1.2fr);align-items:center;gap:12px;background:var(--brand);color:#fff;border-radius:12px;padding:18px 20px;margin:4px 0 8px;}
-  .convert .step span{display:block;font-size:12.5px;color:#A7C1BA;}
+  .convert .step span{display:block;font-size:12.5px;color:#A9BCE6;}
   .convert .step b{display:block;font-size:20px;font-weight:800;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;}
   .convert .step.final b{color:var(--gold);font-size:25px;}
   .convert .op{font-size:12.5px;font-weight:700;color:#D6E4E0;text-align:center;white-space:nowrap;}
@@ -193,7 +199,7 @@
   .route{display:flex;align-items:center;gap:12px;font-weight:800;font-size:15px;max-width:440px;}
   .route .dash{flex:1;height:0;border-top:2px dashed rgba(255,255,255,.3);}
   .route svg.i{color:var(--gold);width:22px;height:22px;}
-  .auth-brand .foot{color:#A7C1BA;font-size:13.5px;}
+  .auth-brand .foot{color:#A9BCE6;font-size:13.5px;}
   .auth-main{display:grid;place-items:center;padding:36px 20px;}
   .auth-card{width:100%;max-width:400px;}
   .auth-card h2{font-size:24px;font-weight:800;margin:0 0 6px;letter-spacing:-.01em;}
@@ -370,6 +376,9 @@
     .side{display:none;}
     .topbar{display:flex;position:sticky;top:0;z-index:20;align-items:center;justify-content:space-between;gap:10px;background:var(--brand);color:#fff;padding:10px 14px;padding-top:calc(10px + env(safe-area-inset-top));}
     .topbar .mark{width:32px;height:32px;font-size:17px;border-radius:9px;}
+    .topbar .logo-card{padding:5px 9px;border-radius:9px;}
+    .topbar .logo-card img{max-width:130px;}
+    .auth-brand .logo-card{max-width:220px;padding:9px 13px;}
     .topbar .wordmark b{font-size:16px;}
     .topbar .wordmark span{font-size:11.5px;}
     main{padding:18px 14px calc(100px + env(safe-area-inset-bottom));}
@@ -2786,7 +2795,7 @@ function renderInner(){
   attachPageHandlers();
 }
 function brandMark(){
-  return `<div class="mark">P</div><div class="wordmark"><b>PHAVI Digital</b><span>Transferts Dubaï → Bujumbura</span></div>`;
+  return `<div class="logo-card"><img src="logo.png" alt="PHAVI Digital" width="720" height="231"></div>`;
 }
 
 /* ---------- Auth views ---------- */
